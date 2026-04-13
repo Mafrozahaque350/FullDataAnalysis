@@ -70,15 +70,12 @@ A complete **all-in-one automated data analysis dashboard** built using Python a
 git clone https://github.com/Mafrozahaque350/FullDataAnalysis.git
 
 # Go to project directory
-cd your-repo-name
+cd FullDataAnalysis
 
 # Install dependencies
 pip install -r requirements.txt
 
 # Run the dashboard
 streamlit run app.py
-```
-
----
 
 ## 📦 Requirements
