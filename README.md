@@ -79,3 +79,11 @@ pip install -r requirements.txt
 streamlit run app.py
 
 ## 📦 Requirements
+streamlit
+pandas
+matplotlib
+seaborn
+openpyxl
+scikit-learn
+python-docx
+fpdf
